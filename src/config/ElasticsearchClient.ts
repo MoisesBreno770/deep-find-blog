@@ -1,0 +1,12 @@
+import { Client } from '@elastic/elasticsearch';
+
+export const elasticClient = new Client({
+  node: 'https://localhost:9200',
+  auth: {
+    username: 'elastic',
+    password: 'xX_eNyPlQgBMnt-GFO-v'
+  },
+  tls: {
+    rejectUnauthorized: false
+  }
+});
